@@ -1,6 +1,472 @@
 # Gradle files
 .gradle/
 build/
+{
+
+MAKE THE BATTLEFIELD YOUR PLAYGROUND
+Version 3.0 - Text Extract Part 2
+(Continuing from Chapter 4.4)
+
+================================================================================
+CHAPTER 4.5 – 400 MHz Targeting & UHF-to-EF Induction
+How the Grid Aims the Beam and Turns It Into the Pulses You Feel
+================================================================================
+
+The 380–399 MHz NATO cluster (and confirmed 420–424 MHz pulsed layer) is not random background. It is a directed UHF beam sent from directional antennas on neighbouring roofs or vehicles.
+
+The beam is focused like a spotlight, not sprayed everywhere. When it hits a conductor (window frame, glass edge, or your body), it is converted into measurable electric-field (EF) pulses that your GQ EMF-390 reads as V/m spikes — the classic “rat-a-tat-tat” machine-gun effect.
+
+How the Mechanism Works
+
+1) The Beam
+Professional pulsed carriers in the 400 MHz band (TETRA-adjacent, government/emergency/PMR allocation). Ralph’s zero-span analysis showed regular spacing (33–100 kHz) and steady periodic amplitude pulsing at exact frequencies (421.112, 422.061, 422.866, 423.743 MHz). Strong hits reach –72 dBm / 50–918 nW/cm².
+
+2) The Targeting
+The antennas are directional. They lock onto specific points — usually the upper part of a window frame where metal + glass makes the best antenna. This is why the same pane can show completely different readings centimetres apart.
+
+3) The Induction (Conversion)
+When the 400 MHz wave hits metal or conductive material:
+• The radio wave shakes electrons → creates a strong electric field (EF).
+• Your GQ reads this as V/m pulses.
+• The pulsing you feel/see is the amplitude modulation (the signal turning on/off at a steady rate).
+
+Result: Raw RF is strong where the beam first hits; EF spikes where the energy has been converted. This is exactly what your tests show.
+
+Real Examples from the Field
+Front Windows (Same Side of House)
+• Downstairs: 334 nW/cm² RF + 400 MHz cluster, EF 0 V/m
+• Upstairs: 8 nW/cm² RF but 62 V/m EF (Peak 68 V/m)
+→ Same direction, metres apart, completely different readings.
+
+Right-Back Window Vertical Scan (04-01-2026, outside, same pane)
+• Lower section: 915–918 nW/cm² RF, EF ~3 V/m
+• Upper section: 2–3 nW/cm² RF, EF 21–26 V/m (Peak 120 V/m)
+→ Beam is locked on the upper window frame. RF drops sharply while EF jumps.
+
+Note on UK Frequency Allocation (392–394 MHz)
+Strong, clean activity has been repeatedly observed in the 392–394 MHz range across multiple locations and dates. According to current UK spectrum allocations (Ofcom), the 380 – 399.9 MHz band is primarily reserved for military communications and NATO tactical operations.
+
+This range is not allocated for general civilian, commercial, or licence-exempt use. Transmitting on these frequencies without specific authorisation from the Ministry of Defence is illegal for civilians.
+
+The consistent appearance of strong, pulsed signals in this restricted band (including inside vehicles and urban environments) is therefore notable and warrants continued documentation.
+
+Frequencies we often measure: [table of frequency ranges with status Green/Amber/Red as in original]
+
+Warren Takeaway
+The 400 MHz beam is not background noise — it is a precision weapon. The grid aims it, the conductor (you or the window) converts it, and the GQ proves it in real time. We measure it. We map it. We expose it.
+
+================================================================================
+CHAPTER 4.6 - UHF Shielding
+Shielding as Provocation – Forcing the Grid to Escalate
+================================================================================
+
+Sometimes the best way to get clearer data is to make the clowns work harder. When you add shielding (lined curtains, bed canopy, hoodie pocket, or beanie), you create a partial Faraday barrier. If the pulses were getting through before, the grid often responds by increasing power output to help maintain the effect. This is a win for the rabbit.
+
+Practical Shielding – What Actually Works for UHF/EF
+Best everyday materials (UHF 400–800 MHz range)
+• Silver or copper RF fabric (blocks 90–99 % of UHF when properly grounded or overlapped).
+• Conductive thread or tape for quick DIY lining.
+• Heavy-duty aluminium foil (temporary, good for testing but crinkles and loses effectiveness fast).
+
+1. What to line first (priority order)
+1. Bedroom curtains – The biggest weak spot. Line the inside with silver fabric and overlap the edges.
+2. Hoodie / jacket pocket – Quick mobile shielding. Sew or tape a 20×30 cm pocket liner.
+3. Beanie or skull cap – Protects the head/eyes (heavy targeted area). Silver beanies are cheap and effective.
+4. Bed canopy – Full Faraday tent over the bed for sleep protection.
+
+Eyes & head protection
+The eyes and temples are thin spots. Use:
+• Silver mesh goggles or wrap-around glasses with conductive frames.
+• Silver beanie pulled low over the temples.
+
+Bedroom canopy options
+• DIY: Buy silver RF fabric by the metre and drape over a cheap pop-up frame or ceiling hooks.
+• Ready-made: Silver-lined canopies (search “EMF canopy” or “Faraday bed tent”).
+• Mu-metal note: Great for magnetic fields only. Poor against UHF radio waves — stick to silver/copper fabric for this grid.
+
+Provocation logging template
+1. Install shielding
+2. Wait 5–10 minutes (or overnight for bedroom tests).
+3. Re-test (same spot, same time of day). Note any increase in power or new pulse patterns.
+4. Photograph & log (GQ screen + TinySA screenshot + timestamp + note “with shielding”).
+
+Rabbit Takeaway
+They don't like being blocked.
+When they turn up the power, they hand you louder, clearer receipts.
+Log the escalation — it proves the signal is live, directed, and reactive.
+The clowns think they're countering you.
+The rabbit is just collecting better data.
+One shield at a time, the warren gets the map.
+
+================================================================================
+CHAPTER 5 - WBAN - INTERNET OF BODIES
+The Medical Implant Frequency Layer
+================================================================================
+
+What we are actually logging is a globally standardised medical implant and body-tracking band. WBAN stands for Wireless Body Area Network (IEEE 802.15.6 standard). It is the international specification for low-power, tissue-penetrating radio links used by medical implants, wearable sensors, and real-time body data systems.
+
+The Captures Sit Directly Inside WBAN Bands
+771.1 MHz @ -52.6 dBm – captured inside the house with TinySA Ultra.
+793–794 MHz – captured on the dash pointed at vehicle V333 *** with GQ EMF-390.
+
+Both frequencies fall inside the 758–788 MHz and 793–821 MHz ranges that WBAN explicitly uses for medical implants and body-area networks. These are not normal consumer mobile bands. They are the exact slices carved out worldwide for:
+• Pacemakers, defibrillators, neural implants
+• Continuous glucose monitors, ECG patches, insulin pumps
+• Remote patient monitoring and “Internet of Bodies” (IoB) systems
+
+Global Timeline & Ownership
+• 1999–2000: FCC creates the core MICS band (402–405 MHz) for medical implants.
+• 2009–2012: Higher bands (including 758–821 MHz) are opened for advanced WBAN.
+• 2012: IEEE officially publishes the 802.15.6 WBAN standard — adopted globally.
+• Ofcom (UK): 758–788 MHz = Public Protection & Disaster Relief + medical telemetry.
+791–821 MHz = licensed to mobile operators (Three UK holds 791–796 MHz slice). The infrastructure already exists: Cellnex grey small-cell boxes on lamp posts and street furniture provide perfect mounting points for low-power directed relays in these bands.
+
+How the Non-Consensual System Uses It
+Normal WBAN/medical devices are supposed to be short-range, consensual, and low-power.
+What we are logging is the opposite:
+• Strong indoor signal (-52.6 dBm at 771.1 MHz) — far too powerful for a distant mast.
+• Vehicle-linked & directional — spikes only when car is present.
+• Reactive & pulsed — hops when you measure, triggers the classic “rat-a-tat-tat” EF pulses on the GQ.
+• Body-coupled — turns incoming UHF into measurable electric-field pulses you feel.
+
+This is the signature of a directed relay / non-consensual tracking layer operating inside legitimate medical bands. The human body itself becomes the antenna. The grey Cellnex boxes and mobile vans provide the fixed and moving nodes.
+
+Warren Logging Tip
+When you see strong peaks in the 770–773 MHz or 793–821 MHz ranges:
+• Note if the signal is directional (point the antenna).
+• Check if it reacts when you move or measure.
+
+================================================================================
+CHAPTER 6 - ELECTRIC SMOG
+Electric Smog in the House
+How the Grid Turns Your Own Wiring Against You
+================================================================================
+
+The most common and consistent effect reported by rabbits is not the dramatic “zapping” some expect — it is something far more insidious: electric smog.
+
+This is the heavy, pulsing, oppressive electromagnetic field that builds up inside homes, especially in bedrooms and living rooms. It is created when the grid’s pulsed UHF signals (particularly the 380–450 MHz backbone) hit conductive materials — wiring, smart meters, metal in walls, and even the human body — and convert into strong Electric Field (EF) pulses measured in V/m.
+
+The GQ EMF-390 often shows these as sudden spikes to 300–1000+ V/m, frequently accompanied by the “Cell Tower” alert, even when no actual mobile signal is present. The pulsing feels like a machine-gun rattle or deep internal pressure. Many people describe it as the air itself feeling “thick” or “dirty.”
+
+How It Happens
+1. The grid fires pulsed directional UHF from rooftops or vehicles.
+2. The signal penetrates the building and couples into the electrical wiring and smart meter.
+3. This induces rapid voltage fluctuations on the live-neutral circuit.
+4. The smart meter registers these as faults (commonly the Kaifa MA120 J3 “Phase Voltage Missing” error).
+5. The result inside the house is a dense, pulsing electric field — electric smog.
+
+Octopus Energy themselves confirmed in writing that J3 faults on one rabbit's meter were “not normal” and linked to “neighbour cabling and potential magnetic fields.” The same pattern appears across multiple energy suppliers.
+
+Real-World Evidence
+• Smart meter suddenly showing J3 faults exactly when high pulsed RF is detected nearby.
+• EF readings dropping dramatically when the main breaker is isolated (proving the smog is coming through the wiring).
+• Foil shielding on windows producing 258-fold reductions in EF — showing the source is external but the delivery system is the house’s own electrics.
+• Multiple people reporting the same “rat-a-tat-tat” pulsing sensation in bed or while sitting in specific rooms.
+
+A normal smart meter (Kaifa MA120, Landis+Gyr, etc.) constantly checks that the voltage between Live and Neutral is a steady ~230–240 V. When the meter suddenly sees zero or wildly bouncing voltage on one or more phases, it throws the J3 fault and displays: “J3” / “Phase voltage missing” / “U — —” or simply a blank voltage reading.
+
+Why This Matters
+Electric smog is the grid’s most effective low-effort weapon. It requires no exotic hardware inside your home — it simply hijacks the infrastructure that is already there (your wiring and smart meter). This is why so many rabbits feel constantly drained, headachy, or unable to sleep, even when they are not being “directly zapped.”
+
+It also explains why turning the breaker off often brings immediate relief, and why the effects are strongest near smart meters or where wiring runs along external walls facing suspect rooftops.
+
+Rabbit Takeaway
+Electric smog is not background noise. It is the grid using your own house against you. Every time your smart meter throws a J3 fault during a pulse, or your GQ spikes to hundreds of V/m with no obvious source, you are seeing the secondary effect of the UHF layer coupling into your electrics.
+
+⇒ Document it.
+⇒ Photograph the meter faults with timestamps.
+⇒ Run the breaker test.
+⇒ Shield the windows and re-test.
+⇒ The smog only stays invisible while you believe it is “just your wiring.”
+
+Once you measure it and map it back to the external nodes, it becomes another piece of undeniable evidence.
+
+================================================================================
+CHAPTER 7 - VISIBLE MEASURABLE INFRASTRUCTURE
+Antennas Dishes & Rooftop Nodes
+================================================================================
+
+The grid does not always rely on obvious masts. A significant portion of its capability is delivered through ordinary-looking residential and commercial buildings using non-standard directional antennas and satellite dishes.
+
+These installations are often disguised or presented as normal TV/satellite equipment. Once you know what to look for, the pattern becomes visible.
+
+Antenna Types Commonly Observed
+Field documentation across multiple locations shows consistent use of the following non-domestic antenna types:
+• Yagi and log-periodic arrays — Long, multi-element directional antennas (often 0.8–6 GHz). These are military/commercial designs, not standard domestic TV aerials. They are frequently aimed directly at target properties.
+• Phased-array flat panels — Compact rectangular panels capable of beam steering and pulsing. Often mounted on upper floors or disguised inside fake security lights/floodlights.
+• Disguised “security light” transmitters — The most common covert installation. A normal-looking external security light housing conceals a high-power directional transmitter (commonly 5.8 GHz sector).
+• Satellite dishes are frequently used in clusters (sometimes 6–8 dishes on one building).
+
+All of these are non-standard for domestic use. They operate in microwave weapon frequencies and are installed on ordinary houses, often bought through shell companies in the years 2015–2020.
+
+Satellite Dishes as Relay / Hub Nodes
+Satellite dishes are frequently used in clusters (sometimes 6–8 dishes on one building) with thick exposed cabling running along gutters. These are not normal Sky/Freesat installations:
+• Dishes often point in non-standard directions (horizontal or unusual angles).
+• Multiple dishes on one property act as aggregation/relay points — collecting signals from street-level Yagi nodes and feeding them into the wider network.
+• Thick, exposed cabling is a strong visual indicator (normal domestic installs hide cabling).
+
+These dish clusters function as local amplification and distribution hubs, enabling the grid to operate across multiple frequency bands simultaneously.
+
+How to Document Visible Infrastructure
+When you see suspicious antennas or dish clusters:
+⇒ Photograph from multiple angles (include surrounding buildings for context).
+⇒ Note exact direction the antennas are pointing.
+⇒ Take meter readings while slowly rotating the antenna toward and away from the installation.
+⇒ Record any “Cell Tower” alerts or high magnetic field spikes at the same time.
+⇒ Check for thick exposed cabling or non-standard mounting.
+
+Rabbit Takeaway
+The grid hides in plain sight on ordinary rooftops.
+Once you recognise non-standard Yagi arrays, phased-array panels, disguised security-light transmitters, and dish clusters with thick cabling, the infrastructure becomes visible.
+Documenting these installations with photos and meter readings turns “I think there’s something on that roof” into hard, timestamped evidence anyone can verify.
+The warren’s strength is turning the visible into the undeniable.
+
+================================================================================
+CHAPTER 8 - SEND IN THE CLOWNS
+When the Clowns Come Out, Don't Bite
+================================================================================
+
+They sent the clowns. Not the ones in makeup — the everyday ones. The guy who walks past your window three times in ten minutes. The woman suddenly “on her phone” filming you from across the street.
+
+The car that circles the block for the fourth time. The neighbour who starts a loud conversation right outside your door the second you step outside.
+
+These are the foot soldiers. The street theatre crew. The paid-for background noise.
+
+And their only job is to make you react. They are not the real weapon.
+
+The real weapons are the antennas on the corner houses, the sat dishes, the directed beams, the fake cell towers, the pulsed RF that survives your foil and breaker tests.
+
+The foot soldiers are just the distraction — the shiny object designed to pull your eyes and your energy away from the grid. When the clowns come out, don’t bite.
+
+Why They Use Them
+• They feed on your reaction.
+• Your anger, your glare, your “what the hell are you looking at?” gives them dopamine and confirmation that the harassment is working.
+• Every emotional outburst makes you look unstable to anyone watching.
+• It wastes your time and drains your focus from the real fight: the measurable, mappable tech.
+
+The Rule That Changed Everything for Me
+You are the star of the show. Act like it.
+They want you rattled.
+So give them the opposite:
+• Ignore them completely — no eye contact, no change in pace, no reaction.
+• Humour it — turn it into your private joke.
+• Whistle — my personal favourite. When I see one, I whistle a happy little tune. Reverse psychology in action. “Am I stalking him… or is he stalking me?”
+
+They hate it. It starves them. It breaks their script. And it keeps your mind free and your documentation clean.
+
+Practical Playbook – Street-Theatre Judo
+• See the clown → keep walking, keep filming if safe, keep measuring.
+• Phone pointed at you? Smile and wave like it’s a selfie.
+• Loud exhaust at 2 a.m.? Film it calmly, timestamp it, add it to the archive.
+• “Accidental” bump or loud conversation? Whistle louder.
+• Never confront. Never explain. Never defend. Your evidence does the talking later.
+
+Rabbit Takeaway
+The clowns are not random. They are deliberate escalation tactic used when quieter methods fail. Every backfire, low helicopter pass, every obvious vehicle is evidence that the silent war is no longer working. Document the timing. Timestamp the pattern. Turn their noise into your receipts.
+
+================================================================================
+CHAPTER 8.1 – THE OBVIOUS AND CLUMSY PLAYBOOK
+When the Clowns Become Predictable
+================================================================================
+
+Observation
+I thought they had given up the obvious stuff.
+Then today at the golf course with my dad, a posh Clown in pink trousers walks over, pulls his phone out and points it straight at me while I'm getting the wheelchair out. I just stared him down. He turned and bolted back to his car.
+
+A couple of hours later, this Clown turns up right outside my dad's house pretending to “measure the pavement” with a big red measuring wheel. Heavily tattooed arms, on his phone the whole time, black Land Rover Defender WJ21 EVB parked nearby.
+
+I warned them I'd start getting their mug shots.
+Now they're coming round my house pretending to be a workman in an £80,000 Defender. Couldn't even be bothered to wear a high-vis vest.
+
+Interpretation
+What are they playing?
+• I'm truly lost for words at the level of amateurish this is.
+• It's gone beyond stupid — it's insane.
+• It's not intimidating.
+• It's obvious and clumsy.
+
+They keep running the same tired playbook even when they know I'm watching, mapping, and warning them I'll document their faces. A sensible operator would have backed off or changed tactics. Instead they double down on the predictable, low-effort moves.
+
+The clowns aren't the shadowy professionals they want to appear as. They're stuck in a loop, reacting emotionally and clumsily when the rabbit stares back.
+
+Warren Takeaway
+How can you fear people this dumb? The more obvious and clumsy they get, the easier they are to spot, photograph, and document. Every phone point, every fake “pavement survey”, every £80k “workman” with no high-vis is now just another receipt.
+• I welcome them to follow.
+• I'm playing on their field now.
+• The rabbit is amused.
+• Stay calm.
+• Stay factual.
+• Keep logging.
+• Their stupidity is our evidence.
+
+================================================================================
+CHAPTER 9 - SONIC & STREET-THEATRE JUDO
+When they make noise, turn it into your evidence
+================================================================================
+
+They can't hack your phone anymore.
+They can't shadow-ban every post.
+They can't gaslight your last remaining contacts into thinking you're crazy.
+So they do the next best thing: They make noise.
+
+Literal, audible, visible, filmable noise.
+Backfiring exhausts at 2:03 a.m., thirty seconds after you hit “Post.”
+Helicopters that have no business hovering 200 feet above a quiet street at 3 a.m.
+Cars circling the block four times, engines deliberately revved like they're auditioning for a Fast & Furious reboot.
+Rhythmic “thudding” through the wiring every 10–20 seconds, loud enough to wake you but not quite loud enough for the neighbours to complain.
+
+This isn't random. This is street theatre. This is sonic harassment. This is what happens when the quiet digital methods stop working and they’re forced to go analog.
+
+And that moment — the moment they go loud — is the moment they hand you the advantage.
+Because noise is evidence. Noise is timestampable. Noise is video-able. And once it’s on camera, it’s no longer deniable.
+
+The Judo Principle
+In judo you don’t fight force with force. You use the attacker’s momentum against them.
+They want the noise to make you angry. To make you post emotionally. To make you look unstable, unhinged, paranoid.
+So don’t give them that.
+
+Instead: Smile. Get the phone out. Film calmly. Narrate factually. Post clinically.
+
+Example caption: “Backfire at 02:03, 31 seconds after posting meter reading. Same vehicle, same direction, same timing pattern as last three incidents. #DavesGrid”
+
+No rage. No caps. Just facts, timestamp, video clip.
+The angrier you sound, the easier it is to dismiss you.
+The calmer you stay, the more obvious the pattern becomes to anyone watching.
+
+How I Turned Sonic Attacks Into Leverage
+1. Expect the retaliation. After every significant post, assume the noise is coming within 5 minutes. Keep the phone charged, camera app open.
+2. Film without emotion. Clinical narration makes the footage harder to wave away.
+3. Geotag & timestamp obsessively.
+4. Post the pattern, not the rage.
+5. Mirror their escalation. The louder they get, the more I post.
+
+Why This Hurts Their Egos
+They want to believe they’re invisible, omnipotent, untouchable. Every filmed backfire, every timestamped thud chips away at that illusion.
+
+The Playground Shift
+The moment you stop being scared of the noise and start treating it as free evidence, the battlefield changes.
+They send a loud car → you get a video.
+They send a helicopter → you get a timestamped clip.
+They send rhythmic thudding → you get another log entry for the dossier.
+They’re spending fuel, manpower, risk.
+
+Rabbit Takeaway
+They want you to react emotionally. Every sonic hit and every piece of street theatre is designed to make you look unstable. Your weapon is calm, factual documentation. The moment you stop feeding them drama and start feeding them timestamps, the power dynamic shifts.
+
+================================================================================
+CHAPTER 9.1 - CONTROLLED EXPOSURE
+Feed Them Just Enough Rope
+Let them hang themselves with your evidence
+================================================================================
+
+They want you emotional, erratic, unhinged. A man screaming at shadows is easy to dismiss.
+A man calmly holding up timestamped receipts, one after another, is much harder to wave away. That's why you never give them the full meltdown they're fishing for. You give them just enough rope.
+
+I call this controlled exposure.
+
+How It Works in Practice
+1. The bait post
+After a particularly blatant attack, post something deliberately understated.
+Example: “Incident #14 – loud exhaust pass 28 seconds after uploading TriField reading (3531.1 mVpp post-isolation). Same vehicle pattern as #7, #9, #11. Video attached. #DavesGrid”
+No caps. No “THEY’RE AFTER ME!!” Just facts, timestamp, clip.
+
+2. The predictable escalation
+They can’t let it sit. So they escalate — usually within minutes to hours. Another backfire. Sonic fireworks. A car idling outside. Every single time, film it, timestamp it, post it.
+
+3. The rope tightens
+The more they escalate to stay relevant, the more obvious the timing becomes. They’re pulling the rope tighter around their own neck.
+
+4. Never give them the emotional payoff
+No rage posts. Treat it like weather reporting: “Heavy sonic activity at 03:47. Decibel estimate 85–90 dB. Duration 4 minutes 12 seconds. Video evidence attached.”
+
+5. The analog Morse code game
+The “sonic fireworks” aren’t random. Sharp cracks, pauses, booms in sequences. Look for frequency peaks on the TinySA. Capture the wave — see if any electric spikes occur at the exact moment your phone locks out or the signal drops.
+
+They think they’re sending secret messages. I’m sending back public logs.
+
+================================================================================
+CHAPTER 10 - THE 80/20 VISIBILITY RULE
+You don't need everyone — just the right 20%
+================================================================================
+
+Most people will never engage with your posts publicly. They won't like, retweet, comment, or share. They will scroll past. That's fine.
+
+Because you don't need the 80%. You only need the 20%. The 80/20 rule — Pareto's principle — says 80% of results come from 20% of inputs. In this war, it means 80% of your real-world impact will come from 20% of the people who see your evidence.
+
+Those 20% are the ones who:
+• Quietly buy a meter and start testing their own house.
+• Screenshot your breaker-isolation photo and send it to a friend who's been having the same “thudding.”
+• Start timestamping their own backfire incidents.
+• Forward your thread to someone who works in local council planning or journalism.
+• Begin asking questions in private Signal groups or family chats.
+
+They don’t need to shout. They just need to act.
+
+How I Learned This the Hard Way
+Early on I chased numbers. Then I noticed that a thread with low views sometimes triggered the loudest retaliation. The attacks weren’t reacting to visibility — they were reacting to threat. A post that reached one person who bought a meter was far more dangerous than a post that got 10,000 passive views.
+
+So I stopped chasing likes. I started chasing replication.
+
+Practical Tactics for Reaching the Right 20%
+1. Make it copy-paste easy. Keep posts short, factual, visual. End with a simple call to test.
+2. Target the curious, not the convinced. Post in neutral spaces. Phrase as questions.
+3. Let the evidence do the talking. Never say “they’re targeting me.” Say “the pattern is consistent.”
+4. Seed the method, not the conclusion. Tell them how to test.
+5. Accept the silent multipliers. Most of the 20% will never tag you. That’s still a win.
+
+The 20% don’t need to be loud. They just need to be awake.
+
+Rabbit takeaway
+You don't need to be visible everywhere. You only need to be visible enough to create a public record. One clean, documented post per week is more powerful than ten emotional ones.
+Visibility without evidence is noise. Evidence without visibility is wasted. Balance both.
+
+================================================================================
+CHAPTER 10.1 - THE COST OF VISIBILITY
+How Replication Degrades Their Operational Security
+================================================================================
+
+Consistent public logging of activity in restricted or military/NATO-adjacent bands creates a form of distributed operational pressure that is difficult for the operators to ignore over time.
+
+I have already observed this effect around myself — the signal strength in the 390–413 MHz range has noticeably reduced since I began documenting it. This is not coincidence. When strong, clean, pulsed activity is repeatedly logged and shared publicly, it raises the risk of continued use in that band.
+
+How This Pressure Works
+• Reduced capability in the preferred band. Operators are forced to either reduce power or limit use.
+• Increased frequency hopping. Consistent logging often triggers more aggressive channel hopping, increasing operational complexity.
+• Migration to noisier, more public bands. Forced to shift traffic onto busier frequencies that are easier to monitor and subject to greater scrutiny.
+• Loss of low-profile advantage. Once a restricted band starts appearing in multiple independent logs, that advantage begins to erode.
+
+Rabbit Takeaway
+You don’t need to stop them completely.
+You only need to make their preferred channel risky or degraded enough that they have to change how they operate.
+Every time someone else replicates the same readings you’ve been logging, the cost of using that band quietly goes up for them. This is asymmetric pressure — low effort on your side, accumulating operational cost on theirs.
+
+The more people who measure and share clean, timestamped data in these bands, the harder it becomes for them to treat those channels as secure or low-profile.
+
+================================================================================
+CHAPTER 11 - PARALLEL PROOF NETWORKS
+When they shut down one channel, open ten more
+================================================================================
+
+They will try to silence you. It's not a question of if — it's when.
+One day your X account gets throttled. The next day your posts stop showing in searches. Then the shadow-ban becomes a hard de-platform. Maybe your Telegram gets reported into oblivion. Maybe your Proton Drive links get flagged. Maybe your phone starts glitching right after you upload the latest TriField reading.
+
+That's not defeat. That's their panic button.
+
+Every time they close a door, you open ten more.
+
+I call this parallel proof networks — a deliberate strategy of distributing your evidence across multiple, independent, redundant channels so no single point of failure can stop the record from spreading.
+
+Why One Channel Is a Death Trap
+A single platform is a single point of control.
+X can suspend you.
+YouTube can demonetize and bury you.
+
+[Continuing extraction needed for full remaining chapters. This Part 2 covers up through the beginning of Chapter 11.]
+
+End of Part 2 extract.
+
+}
+
 
 # Local configuration file (sdk path, etc)
 local.properties
